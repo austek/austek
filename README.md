@@ -16,23 +16,17 @@ on Kurdish text-to-speech.
 
 **Contract testing**
 
-- **[pact-avro-plugin](https://github.com/austek/pact-avro-plugin)** — a Pact
+- **[pact-avro-plugin](https://github.com/ZirekHQ/pact-avro-plugin)** — a Pact
   plugin for verifying Avro-encoded messages, so contract tests cover binary
   payloads and not just JSON.
   [docs](https://austek.github.io/pact-avro-plugin/)
 
 **Accessibility & Kurdish TTS**
 
-- **[sonata-nvda](https://github.com/austek/sonata-nvda)** — actively maintained
-  fork of [mush42/sonata-nvda](https://github.com/mush42/sonata-nvda): fast,
-  fully local neural text-to-speech for the NVDA screen reader, using Piper
-  voices through the Sonata engine. Shipping releases past upstream's v3.1.0.
-  **Windows testers and co-maintainers welcome** — see the open issues.
-- Also carrying forward the stack it depends on: [sonata](https://github.com/austek/sonata)
-  (Rust inference engine), [libtashkeel](https://github.com/austek/libtashkeel),
-  [tqsm](https://github.com/austek/tqsm).
-- Contributing Kurdish (Kurmanji) language support upstream to
-  [espeak-ng](https://github.com/espeak-ng/espeak-ng).
+Maintained under [ZirekHQ](https://github.com/ZirekHQ) — local neural TTS and
+NVDA screen-reader support for Kurdish and other under-served languages.
+[dengjen-nvda](https://github.com/ZirekHQ/dengjen-nvda) is in the official NVDA
+Add-on Store. **Windows testers and co-maintainers welcome.**
 
 ### Contributing to
 
